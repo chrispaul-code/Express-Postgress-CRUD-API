@@ -1,0 +1,11 @@
+Packages 
+
+express
+dotenv
+pg
+cors
+joi
+
+ npm i --save-dev nodemon
+
+ docker pull postgres
